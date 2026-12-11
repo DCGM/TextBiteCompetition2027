@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="800" viewBox="0 0 1640 800">
+  <rect width="1640" height="800" fill="#e4e9ef"/>
+  <g fill="#f8fafc" stroke="#c3ccd6" stroke-width="2">
+    <rect x="130" y="60" width="440" height="680"/>
+    <rect x="600" y="60" width="440" height="680"/>
+    <rect x="1070" y="60" width="440" height="680"/>
+  </g>
+  <g opacity="0.55">
+    <rect x="160" y="100" width="380" height="40" fill="#7fa7d8"/>
+    <rect x="160" y="160" width="180" height="260" fill="#e8a87c"/>
+    <rect x="360" y="160" width="180" height="420" fill="#8cc5a1"/>
+    <rect x="160" y="440" width="180" height="270" fill="#c9a3d9"/>
+    <rect x="360" y="600" width="180" height="110" fill="#e8d27c"/>
+    <rect x="630" y="100" width="380" height="60" fill="#e8a87c"/>
+    <rect x="630" y="180" width="120" height="530" fill="#7fa7d8"/>
+    <rect x="760" y="180" width="120" height="300" fill="#8cc5a1"/>
+    <rect x="890" y="180" width="120" height="300" fill="#c9a3d9"/>
+    <rect x="760" y="500" width="250" height="210" fill="#e8d27c"/>
+    <rect x="1100" y="100" width="380" height="300" fill="#8cc5a1"/>
+    <rect x="1100" y="420" width="380" height="290" fill="#7fa7d8"/>
+  </g>
+  <rect x="290" y="372" width="1060" height="72" rx="8" fill="#ffffff" opacity="0.92"/>
+  <text x="820" y="422" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" fill="#334e68">Example pages with articles — image coming soon</text>
+</svg>
