@@ -122,11 +122,9 @@
     <section id="schedule">
         <h2>Schedule</h2>
         <table>
-            <tr><td>13 December 2026</td><td>Website live</td></tr>
             <tr><td>January 2027</td><td>Training data, evaluation script, baselines and starter kit released</td></tr>
             <tr><td>February 2027</td><td>Test pages released</td></tr>
             <tr><td>3 April 2027</td><td>Deadline for test submissions and short method descriptions</td></tr>
-            <tr><td>18–22 August 2027</td><td>Results presented at ICDAR 2027</td></tr>
         </table>
     </section>
 
@@ -134,7 +132,10 @@
         <h2>Task</h2>
         <p>
             Digitized newspapers are served page by page, but readers and researchers work with articles.
-            The task is to split historical newspaper pages into articles.
+            The task is to split historical newspaper pages into articles. A newspaper page holds many articles side
+            by side: an article can run across several columns, continue below a picture or next to unrelated texts,
+            and headlines, advertisements and running headers sit in between. Separating the articles combines
+            layout analysis, reading order and understanding of the text.
         </p>
         <p>
             <strong>Input:</strong> a page image and its OCR in PAGE XML (text lines with polygons and transcriptions).<br>
@@ -149,15 +150,9 @@
     <section id="dataset">
         <h2>Dataset</h2>
         <p>
-            The competition extends the TextBite dataset with 1,786 new, publicly available pages of 24 Czech
-            periodicals from 1950–1999, mostly with two or more columns. Annotators grouped the regions of each page
-            into articles; every OCR line carries the id of its article or is marked as unannotated (e.g. running
-            headers).
+            The pages are scans of Czech newspapers and periodicals from the second half of the 20th century, provided
+            by Czech digital libraries. The articles on each page were annotated manually.
         </p>
-        <table>
-            <tr><td>Training</td><td>1,430 new pages (13,944 articles, 347k text lines). The existing TextBite dataset (about 8,450 pages) may be used as additional training data.</td></tr>
-            <tr><td>Test</td><td>356 new pages (3,215 articles, 89k text lines). The ground truth stays hidden until the end of the competition.</td></tr>
-        </table>
         <p class="note">The training data will be released in January 2027.</p>
     </section>
 
@@ -165,13 +160,7 @@
         <h2>Evaluation</h2>
         <p>
             Methods are scored on text lines: on every page, the predicted grouping of lines into articles is compared
-            with the annotated one, and the scores are averaged over pages. The ranking metric is
-            <strong>B-cubed F1</strong>.
-        </p>
-        <p>
-            We also report B-cubed precision and recall, pairwise precision, recall and F1, the adjusted Rand index and
-            the share of articles recovered exactly or with IoU&nbsp;&gt;&nbsp;0.5, with 95% bootstrap confidence
-            intervals.
+            with the annotated one using clustering metrics. The main ranking metric is <strong>B-cubed F1</strong>.
         </p>
         <p class="note">The evaluation script will be released together with the training data.</p>
     </section>
