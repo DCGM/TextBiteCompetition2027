@@ -67,7 +67,9 @@
         .hero { text-align: center; padding: 48px 0 8px; }
         .hero h1 { font-size: 2rem; line-height: 1.3; margin: 0 0 8px; }
         .hero .subtitle { color: var(--muted); margin: 0 0 28px; font-size: 1.1rem; }
+        .hero figure { margin: 0; }
         .hero img { width: 100%; height: auto; border: 1px solid var(--line); }
+        .hero figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 6px; }
         h2 { margin-top: 48px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
         table { border-collapse: collapse; width: 100%; }
         td { padding: 6px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -104,7 +106,10 @@
     <section class="hero" id="top">
         <h1>ICDAR 2027 Competition on Newspaper Article Separation in Historical Czech Documents</h1>
         <p class="subtitle">TextBite 2027</p>
-        <img src="img/placeholder.svg" alt="Placeholder: example newspaper pages with their articles highlighted">
+        <figure>
+            <img src="img/examples.jpg" alt="Three newspaper pages with their text lines coloured by article">
+            <figcaption>Training pages with ground-truth articles (one colour per article, unannotated lines grey).</figcaption>
+        </figure>
     </section>
 
     <section id="news">
